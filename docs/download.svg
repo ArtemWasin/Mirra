@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="54" viewBox="0 0 330 54">
+  <rect x="1" y="1" width="328" height="52" rx="13" fill="#83E8D0" stroke="#52BBAA"/>
+  <g stroke="#0C2E2B" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 15v15m-6-6 6 6 6-6M22 30v5q0 3 3 3h14q3 0 3-3v-5"/>
+  </g>
+  <text x="179" y="33.5" text-anchor="middle" fill="#0C2E2B" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="17">Скачать Mirra 1.1 для Windows</text>
+</svg>
