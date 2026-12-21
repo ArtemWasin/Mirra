@@ -1,0 +1,13 @@
+# Результаты локальной сборки
+/src/mirra.ico
+/src/mirra.res.o
+*.exe
+*.obj
+*.pdb
+*.zip
+
+# Файлы среды разработки
+.vs/
+.idea/
+*.user
+Thumbs.db
