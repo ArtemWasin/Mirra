@@ -1,0 +1,7 @@
+# Строки манифеста и шейдера должны оставаться одинаковыми при сборке на Windows.
+* text=auto eol=lf
+*.gif binary
+*.png binary
+*.ico binary
+*.zip binary
+*.exe binary
